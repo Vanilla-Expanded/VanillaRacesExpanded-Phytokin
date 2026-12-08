@@ -7,7 +7,6 @@
 		<description>Carriers of this gene have natural-looking, leafy hair.</description>
 		<iconPath>UI/Icons/Genes/Gene_HairStyleFoliageOnly</iconPath>
 		
-		<biostatCpx>1</biostatCpx>
 		<hairTagFilter>
 			<whitelist>true</whitelist>
 			<tags>
